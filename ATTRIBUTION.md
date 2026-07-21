@@ -2,6 +2,8 @@
 
 This repository is maintained by **varuntiwari27** and contains coursework-oriented machine learning projects.
 
+Some notebooks retain course-provided prompt/context cells so the assignment requirements remain understandable. Those prompt cells are not claimed as original writing. The repository's analysis, executed code, visualizations, summaries, and project-specific findings should be reviewed separately from the prompt material.
+
 ## Project Sources
 
 - `uc-berkeley/amazon-coupon`: Uses the UCI Machine Learning Repository "In-vehicle coupon recommendation" dataset, collected through an Amazon Mechanical Turk survey.
@@ -14,4 +16,5 @@ This repository is maintained by **varuntiwari27** and contains coursework-orien
 - Do not remove required dataset citations, license notices, or source files.
 - Keep assignment prompt text identifiable as coursework context where it appears in notebooks.
 - If any code or narrative was adapted from a third-party repository, add the original source, license, and the nature of the adaptation before publishing or submitting.
-- Git commit history is provenance. Historical authorship should not be rewritten unless correcting your own account identity with clear authorization and disclosure.
+- Do not rely on variable renaming, reordered cells, or cosmetic prose edits to address plagiarism concerns. Use original analysis, transparent citations, and documented adaptations instead.
+- Git commit history is provenance. Historical authorship should only be rewritten when correcting your own account identity with clear authorization and disclosure.
