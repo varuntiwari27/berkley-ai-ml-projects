@@ -6,10 +6,12 @@ This repository is maintained by **varuntiwari27** and contains machine learning
 
 | Project | Focus | Primary Artifact |
 | --- | --- | --- |
-| Amazon Coupon Acceptance | Exploratory analysis of driver coupon acceptance behavior | `uc-berkeley/amazon-coupon/prompt.ipynb` |
-| Used Car Price Drivers | Regression modeling and business recommendations for used car pricing | `uc-berkeley/used-cars/prompt_II.ipynb` |
-| Bank Marketing Classifiers | Comparison of KNN, Logistic Regression, Decision Tree, and SVM classifiers | `uc-berkeley/comparing-classifiers/prompt_III.ipynb` |
-| Exercise Posture Detection | Image-based exercise form classification with CNN, pose features, and model fusion | `uc-berkeley/exercise-posture-detection/notebooks/exercise-posture-detection.ipynb` |
+| Amazon Coupon Acceptance | Exploratory analysis of driver coupon acceptance behavior | [prompt.ipynb](uc-berkeley/amazon-coupon/prompt.ipynb) |
+| Used Car Price Drivers | Regression modeling and business recommendations for used car pricing | [prompt_II.ipynb](uc-berkeley/used-cars/prompt_II.ipynb) |
+| Bank Marketing Classifiers | Comparison of KNN, Logistic Regression, Decision Tree, and SVM classifiers | [prompt_III.ipynb](uc-berkeley/comparing-classifiers/prompt_III.ipynb) |
+| Exercise Posture Detection | Image-based exercise form classification with CNN, pose features, and model fusion | [exercise-posture-detection.ipynb](uc-berkeley/exercise-posture-detection/notebooks/exercise-posture-detection.ipynb) |
+
+For a portfolio-style overview of every AI/ML project, see [AI_ML_PORTFOLIO.md](AI_ML_PORTFOLIO.md). Each project folder also includes an `AI_ML_PROJECT.md` card with business framing, ML task definition, evaluation plan, limitations, and resume-ready positioning.
 
 ## Attribution
 

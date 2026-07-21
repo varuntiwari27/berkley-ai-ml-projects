@@ -56,13 +56,15 @@ The included `data/bank-additional-names.txt` file contains the dataset citation
 ## Project Structure
 ```
 ├── README.md
-├── comparing_classifiers.ipynb
+├── prompt_III.ipynb
 └── data/
-    └── bank_marketing.csv
+    ├── bank-additional.csv
+    ├── bank-additional-full.csv
+    └── bank-additional-names.txt
 ```
 
 - `README.md`: Project summary and findings
-- `comparing_classifiers.ipynb`: Jupyter Notebook containing data preparation, modeling, evaluation, and analysis
+- `prompt_III.ipynb`: Jupyter Notebook containing data preparation, modeling, evaluation, and analysis
 - `data/`: Folder containing the dataset
 
 ---
