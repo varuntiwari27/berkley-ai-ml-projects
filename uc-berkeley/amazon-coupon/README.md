@@ -12,8 +12,19 @@ This repo explores **who accepts location-based coupons** using the UCI “In-ve
 - **File:** `./data/coupons.csv`
 - **Shape (after load):** ~12.7k rows × 26 columns
 - **Duplicates:** ~74 rows
-- **Source:** UCI Machine Learning Repository, "In-vehicle coupon recommendation" dataset, collected through an Amazon Mechanical Turk survey.
+- **Source:** [UCI Machine Learning Repository, "In-Vehicle Coupon Recommendation"](https://archive.ics.uci.edu/dataset/603/in+vehicle+coupon+recommendation), collected through an Amazon Mechanical Turk survey.
+- **Citation / DOI:** In-Vehicle Coupon Recommendation [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5GS4P
+- **License:** CC BY 4.0
   
+---
+
+## My Approach
+
+- Started with data quality checks, duplicate review, and categorical-value inspection to understand the survey responses before drawing behavioral conclusions.
+- Focused first on bar-coupon acceptance because the assignment prompt asks for subgroup comparisons and the signal is easy to interpret with visit-frequency and age segments.
+- Extended the analysis to coffee-house coupons by comparing acceptance across visit frequency, time of day, passenger type, and expiration window.
+- Used simple proportions and visual summaries so the findings stay explainable for a non-technical marketing audience.
+
 ---
 
 ## How to run
@@ -51,9 +62,18 @@ This repo explores **who accepts location-based coupons** using the UCI “In-ve
 - **Overall Coffee House Coupon Acceptance:** **~43.10%**.
 - **Time of day:** **6PM** shows maximum percentage of visitors (**~25.54%**).
 - **Maximum Coupon Accepted Time:** **2PM** shows maximum percentage of coupons accepted (**~66.15%**).
-- **Friends Passanger:** Riding with a Friends Passanger has coupons higher acceptance (**~67.31%**).
+- **Friends passenger:** Riding with friends has higher coupon acceptance (**~67.31%**).
 - **Expiration:** **2‑hour** expiry performs better (**~84.05%**) than longer windows **1‑day** (urgency effect).
-  
+
+---
+
+## Limitations
+
+- The dataset is survey-based, so stated intent may not match real purchase or redemption behavior.
+- Many fields are categorical and self-reported; missing values or ambiguous category labels can affect subgroup comparisons.
+- The analysis emphasizes descriptive patterns rather than a causal estimate of what makes a driver accept a coupon.
+- Reported percentages should be regenerated from the notebook after any data cleaning or filtering changes.
+
 ---
 
 ## Files

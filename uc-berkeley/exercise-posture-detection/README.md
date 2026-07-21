@@ -36,12 +36,21 @@ This project develops a hybrid machine learning system to classify exercise form
 | **Labels** | Binary (Correct / Incorrect) |
 | **Image Resolution** | 640×480, resized to 224×224 |
 | **Source** | Pexels stock photos + 12 augmentations per base image |
+| **Source Terms** | [Pexels License](https://www.pexels.com/legal-pages/license/) and [Terms of Service](https://www.pexels.com/terms-of-service/) |
 
 ## Attribution and Provenance
 
 - This project is maintained in this repository by **varuntiwari27**.
 - Image sources are documented as Pexels stock photos with generated augmentations. Retain the original image source/license records before redistributing the full image dataset.
+- Verify permissions before reusing Pexels images for machine learning dataset construction, model training, or redistribution.
 - The modeling workflow uses TensorFlow/Keras, TensorFlow Hub MoveNet, scikit-learn, OpenCV, pandas, NumPy, Matplotlib, Seaborn, and Plotly.
+
+## My Approach
+
+- Built a hybrid comparison to test both interpretable pose-derived features and raw-image CNN learning.
+- Extracted biomechanical angles with MoveNet so incorrect predictions can be connected back to posture signals such as knee, hip, elbow, shoulder, and spine angles.
+- Trained a CNN as a stronger visual baseline, then tested a probability-averaging fusion model to see whether image and pose signals complemented each other.
+- Evaluated results with F1 score because missing unsafe form and falsely warning users both have practical product costs.
 
 ### Exercise Distribution
 | Exercise | Correct | Incorrect | Total |
@@ -63,6 +72,13 @@ This project develops a hybrid machine learning system to classify exercise form
    - Fusion ensemble (probability averaging)
    - Exercise type classifier (4-class CNN)
 5. **Evaluation** — Accuracy, F1, Precision, Recall, confusion matrix, cross-validation
+
+## Limitations
+
+- The dataset is small and heavily augmented, so high scores may reflect dataset-specific artifacts rather than robust exercise-form understanding.
+- Single images do not capture movement quality, rep timing, fatigue, or camera-angle changes that matter in real exercise coaching.
+- Pexels image permissions and source records should be verified before redistributing the image set or using it for production model training.
+- A deployable posture-feedback system would need more diverse data, video-based validation, privacy review, and safety testing.
 
 ## Technologies
 

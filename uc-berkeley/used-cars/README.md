@@ -9,6 +9,19 @@ This project explores a dataset of over 400,000 used car listings to understand 
 
 The notebook identifies the data as a Kaggle used-car listings dataset. The original dataset contained roughly 3 million records; this repository uses the course-provided 426K-row subset at `data/vehicles.csv` for reproducible analysis.
 
+- **Source:** [Kaggle Used Cars Dataset by Austin Reese](https://www.kaggle.com/datasets/austinreese/craigslist-carstrucks-data/data)
+- **Original collection:** Craigslist vehicle listings
+- **License:** CC0: Public Domain
+
+---
+
+## My Approach
+
+- Treated price as the target variable and built the workflow around dealer-facing interpretability: which listing attributes appear to move price most.
+- Cleaned noisy marketplace data by filtering implausible prices, handling missing values, and engineering vehicle age from model year.
+- Compared regularized linear models with tree-based regressors to balance explainability against predictive performance.
+- Framed the final output as inventory and pricing guidance rather than only a model-score exercise.
+
 ---
 
 ## Summary of Findings
@@ -25,6 +38,15 @@ The notebook identifies the data as a Kaggle used-car listings dataset. The orig
 - Ridge and Lasso Regression (with hyperparameter tuning)
 - Random Forest Regressor
 - Gradient Boosting Regressor (GridSearchCV used for tuning)
+
+---
+
+## Limitations
+
+- Craigslist listings can include errors, duplicates, missing fields, and non-standard seller descriptions.
+- Asking price is not the same as final sale price, so the model estimates listing behavior rather than transaction value.
+- Location, timing, and market conditions can change quickly; results should be refreshed before using the analysis for current pricing decisions.
+- The strongest model may not explain every individual listing well, especially for rare manufacturers, custom vehicles, or outlier mileage/condition combinations.
 
 ---
 

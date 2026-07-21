@@ -6,10 +6,10 @@ Some notebooks retain course-provided prompt/context cells so the assignment req
 
 ## Project Sources
 
-- `uc-berkeley/amazon-coupon`: Uses the UCI Machine Learning Repository "In-vehicle coupon recommendation" dataset, collected through an Amazon Mechanical Turk survey.
-- `uc-berkeley/used-cars`: Uses the course-provided subset of a Kaggle used-car listings dataset. The original dataset is described in the notebook as containing roughly 3 million records; this repository uses the 426K-row subset in `data/vehicles.csv`.
-- `uc-berkeley/comparing-classifiers`: Uses the UCI Machine Learning Repository Bank Marketing dataset. Keep `data/bank-additional-names.txt` with the data because it includes citation and source details.
-- `uc-berkeley/exercise-posture-detection`: Uses image data documented as Pexels stock photos plus generated augmentations. Retain original image source/license records before redistributing the full dataset.
+- `uc-berkeley/amazon-coupon`: Uses the UCI Machine Learning Repository [In-Vehicle Coupon Recommendation](https://archive.ics.uci.edu/dataset/603/in+vehicle+coupon+recommendation) dataset, collected through an Amazon Mechanical Turk survey. UCI lists DOI `10.24432/C5GS4P` and license `CC BY 4.0`.
+- `uc-berkeley/used-cars`: Uses the course-provided subset of Austin Reese's Kaggle [Used Cars Dataset](https://www.kaggle.com/datasets/austinreese/craigslist-carstrucks-data/data), scraped from Craigslist listings. Kaggle lists this dataset as `CC0: Public Domain`.
+- `uc-berkeley/comparing-classifiers`: Uses the UCI Machine Learning Repository [Bank Marketing](https://archive.ics.uci.edu/dataset/222/bank+marketing) dataset. UCI lists DOI `10.24432/C5K306` and license `CC BY 4.0`. Keep `data/bank-additional-names.txt` with the data because it includes citation and source details.
+- `uc-berkeley/exercise-posture-detection`: Uses image data documented as Pexels stock photos plus generated augmentations. Retain original image source/license records before redistributing the full dataset. Pexels content is governed by the [Pexels License](https://www.pexels.com/legal-pages/license/) and [Terms of Service](https://www.pexels.com/terms-of-service/).
 
 ## Academic Integrity Notes
 

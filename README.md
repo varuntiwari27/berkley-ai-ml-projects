@@ -17,6 +17,15 @@ Course prompt/context cells are retained in some notebooks so the assignment req
 
 Dataset and source notes are documented in `ATTRIBUTION.md` and in the individual project READMEs. Keep those notes with the repository when sharing, submitting, or reusing the work.
 
+## Source and License Summary
+
+| Project | Dataset Source | License / Terms |
+| --- | --- | --- |
+| Amazon Coupon Acceptance | [UCI In-Vehicle Coupon Recommendation](https://archive.ics.uci.edu/dataset/603/in+vehicle+coupon+recommendation) | CC BY 4.0 |
+| Used Car Price Drivers | [Kaggle Used Cars Dataset](https://www.kaggle.com/datasets/austinreese/craigslist-carstrucks-data/data) | CC0: Public Domain |
+| Bank Marketing Classifiers | [UCI Bank Marketing](https://archive.ics.uci.edu/dataset/222/bank+marketing) | CC BY 4.0 |
+| Exercise Posture Detection | Pexels stock photos plus generated augmentations | [Pexels License](https://www.pexels.com/legal-pages/license/) and [Terms](https://www.pexels.com/terms-of-service/); original image records should be retained before redistribution |
+
 ## Reproducibility
 
 Each project folder includes its own notebook and README. Run notebooks from their project directories so relative data and image paths resolve correctly.

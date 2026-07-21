@@ -35,9 +35,21 @@ The dataset is sourced from the **UC Irvine Machine Learning Repository** and co
 - Feature types: Categorical and continuous variables related to customer profile and campaign history
 
 Dataset link (as referenced in the assignment):  
-https://archive.ics.uci.edu/ml/datasets/Bank+Marketing
+https://archive.ics.uci.edu/dataset/222/bank+marketing
+
+- **Citation / DOI:** Moro, S., Rita, P., & Cortez, P. (2014). Bank Marketing [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5K306
+- **License:** CC BY 4.0
 
 The included `data/bank-additional-names.txt` file contains the dataset citation request and source details; keep that file with the dataset when redistributing or presenting this work.
+
+---
+
+## My Approach
+
+- Preserved the assignment framing but made the modeling comparison explicit: baseline behavior, tuned performance, runtime, and interpretability.
+- Encoded categorical features and scaled numerical features before comparing KNN, Logistic Regression, Decision Tree, and SVM models.
+- Used recall and F1 alongside accuracy because the positive class is the business outcome of interest and the dataset is imbalanced.
+- Favored Logistic Regression in the final recommendation because it gives a practical balance of speed, interpretability, and performance.
 
 ---
 
@@ -117,6 +129,15 @@ Overall, **Logistic Regression** delivered the best balance between performance,
 - Incorporate recall-focused evaluation when optimizing future models.
 - Explore ensemble methods (e.g., Random Forest, Gradient Boosting) as a next step.
 - Collect additional behavioral and temporal features to further improve predictions.
+
+---
+
+## Limitations
+
+- The dataset is historical marketing data from 2008-2010, so campaign behavior may not reflect current customer behavior or regulations.
+- Class imbalance means accuracy alone can overstate model usefulness; threshold tuning and calibration would be needed before deployment.
+- The analysis compares standard supervised models but does not fully optimize feature selection, class weighting, or cost-sensitive decision rules.
+- Business deployment would require monitoring drift, customer-contact policies, and fairness/privacy considerations.
 
 ---
 
